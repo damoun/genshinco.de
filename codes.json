@@ -1,5 +1,25 @@
 [
   {
+    "code": "CRYOARCHONAFS",
+    "rewards": "Primogem*100;Hero's Wit*5",
+    "source": "hoyo-codes"
+  },
+  {
+    "code": "THEHEADMAID",
+    "rewards": "Primogem*100;Mora*50000",
+    "source": "hoyo-codes"
+  },
+  {
+    "code": "BDDXLL2RKD9S",
+    "rewards": "Primogem*60;Adventurer's Experience*5",
+    "source": "hoyo-codes"
+  },
+  {
+    "code": "AZHGG7H2ZQZS",
+    "rewards": "Mora*10000;Adventurer's Experience*10;Fine Enhancement Ore*5;Stir-Fried Fish Noodles*5;Jueyun Chili Chicken*5",
+    "source": "hoyo-codes"
+  },
+  {
     "code": "PJ2KEBRAYSRM",
     "rewards": "Primogem*60;Adventurer's Experience*5",
     "source": "hoyo-codes"
@@ -20,8 +40,8 @@
     "source": "hoyo-codes"
   },
   {
-    "code": "AZHGG7H2ZQZS",
-    "rewards": "",
+    "code": "THEWORLDSHELOVES",
+    "rewards": "Primogem*100;Mystic Enhancement Ore*10",
     "source": "hoyo-codes"
   }
 ]
