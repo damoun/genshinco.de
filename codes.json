@@ -1,15 +1,5 @@
 [
   {
-    "code": "CRYOARCHONAFS",
-    "rewards": "Primogem*100;Hero's Wit*5",
-    "source": "hoyo-codes"
-  },
-  {
-    "code": "THEHEADMAID",
-    "rewards": "Primogem*100;Mora*50000",
-    "source": "hoyo-codes"
-  },
-  {
     "code": "BDDXLL2RKD9S",
     "rewards": "Primogem*60;Adventurer's Experience*5",
     "source": "hoyo-codes"
@@ -42,11 +32,6 @@
   {
     "code": "POYMANSXF877",
     "rewards": "Primogem*20;Geode of Replication*160",
-    "source": "hoyo-codes"
-  },
-  {
-    "code": "THEWORLDSHELOVES",
-    "rewards": "Primogem*100;Mystic Enhancement Ore*10",
     "source": "hoyo-codes"
   }
 ]
