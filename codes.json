@@ -1,6 +1,11 @@
 [
   {
     "code": "AMONGSNEZHNAYA",
+    "rewards": "Mora*20000;Hero's Wit*3;Rimecurrant Ice Cream;Mint Jelly",
+    "source": "hoyo-codes"
+  },
+  {
+    "code": "ULBBS93Q1I7R",
     "rewards": "",
     "source": "hoyo-codes"
   },
